@@ -1,0 +1,29 @@
+{
+    "PickPlace": {
+        "checkpoints": [
+            {
+                "steps": 200064,
+                "file_path": "results\\pickplace_03\\PickPlace\\PickPlace-200064.onnx",
+                "reward": 0.180914669720964,
+                "creation_time": 1781313377.7487974,
+                "auxillary_file_paths": [
+                    "results\\pickplace_03\\PickPlace\\PickPlace-200064.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 200064,
+            "file_path": "results\\pickplace_03\\PickPlace.onnx",
+            "reward": 0.180914669720964,
+            "creation_time": 1781313377.7487974,
+            "auxillary_file_paths": [
+                "results\\pickplace_03\\PickPlace\\PickPlace-200064.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.1+cpu"
+    }
+}

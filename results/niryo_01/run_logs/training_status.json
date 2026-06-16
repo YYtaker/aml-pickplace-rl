@@ -1,0 +1,29 @@
+{
+    "NiryoPickPlace": {
+        "checkpoints": [
+            {
+                "steps": 200021,
+                "file_path": "results\\niryo_01\\NiryoPickPlace\\NiryoPickPlace-200021.onnx",
+                "reward": -0.9508236755058169,
+                "creation_time": 1781571756.1994138,
+                "auxillary_file_paths": [
+                    "results\\niryo_01\\NiryoPickPlace\\NiryoPickPlace-200021.pt"
+                ]
+            }
+        ],
+        "final_checkpoint": {
+            "steps": 200021,
+            "file_path": "results\\niryo_01\\NiryoPickPlace.onnx",
+            "reward": -0.9508236755058169,
+            "creation_time": 1781571756.1994138,
+            "auxillary_file_paths": [
+                "results\\niryo_01\\NiryoPickPlace\\NiryoPickPlace-200021.pt"
+            ]
+        }
+    },
+    "metadata": {
+        "stats_format_version": "0.3.0",
+        "mlagents_version": "1.1.0",
+        "torch_version": "2.2.1+cpu"
+    }
+}
